@@ -1213,6 +1213,16 @@ function OrderPageContent() {
     '2026-07-07', // Closed - in-store only
     '2026-09-23', // Closed - in-store only
     '2026-10-30', // Closed all day
+    '2026-12-24', // Holiday closure
+    '2026-12-25', // Holiday closure
+    '2026-12-26', // Holiday closure
+    '2026-12-27', // Holiday closure
+    '2026-12-28', // Holiday closure
+    '2026-12-31', // Holiday closure
+    '2027-01-01', // Holiday closure
+    '2027-01-02', // Holiday closure
+    '2027-01-03', // Holiday closure
+    '2027-01-04', // Holiday closure
   ];
 
   // Dates when online ordering stops partway through the day (hour in 24h local time)
@@ -1238,6 +1248,16 @@ function OrderPageContent() {
     '2026-09-23': 'Online Ordering Closed Today - Come Visit Us In Store',
     '2026-10-29': 'Business is now closed - will reopen on Saturday, October 31st',
     '2026-10-30': 'Business is now closed - will reopen on Saturday, October 31st',
+    '2026-12-24': 'Online Ordering Closed for Holiday - will reopen on Tuesday, December 29th',
+    '2026-12-25': 'Online Ordering Closed for Holiday - will reopen on Tuesday, December 29th',
+    '2026-12-26': 'Online Ordering Closed for Holiday - will reopen on Tuesday, December 29th',
+    '2026-12-27': 'Online Ordering Closed for Holiday - will reopen on Tuesday, December 29th',
+    '2026-12-28': 'Online Ordering Closed for Holiday - will reopen on Tuesday, December 29th',
+    '2026-12-31': 'Online Ordering Closed for Holiday - will reopen on Tuesday, January 5th',
+    '2027-01-01': 'Online Ordering Closed for Holiday - will reopen on Tuesday, January 5th',
+    '2027-01-02': 'Online Ordering Closed for Holiday - will reopen on Tuesday, January 5th',
+    '2027-01-03': 'Online Ordering Closed for Holiday - will reopen on Tuesday, January 5th',
+    '2027-01-04': 'Online Ordering Closed for Holiday - will reopen on Tuesday, January 5th',
     '2026-05-19': 'Online Ordering Will Return on 05/26/2026',
     '2026-05-20': 'Online Ordering Will Return on 05/26/2026',
     '2026-05-21': 'Online Ordering Will Return on 05/26/2026',
